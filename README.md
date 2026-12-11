@@ -1,249 +1,155 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=220&section=header&text=Jyoti%20Swaroop%20Mani%20Tripathi&fontSize=32&fontColor=FFFFFF&fontAlignY=38&desc=Linux%20System%20Administrator%20%7C%20Linux%20Engineering&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+# Jyoti Swaroop Mani Tripathi
 
-<br/>
+### Linux System Administrator · Automation · Cloud & DevOps
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+Linux+World+%F0%9F%90%A7;Enterprise+Linux+%7C+RHEL+%7C+Ansible;Automation+%7C+Kubernetes+%7C+Containers;Exploring+Linux+Internals+%26+C" />
+*Automate. Manage. Scale.*
 
-<br/><br/>
-
-<a href="https://github.com/tripathi1988">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/jyoti-swaroop-mani-tripathi-741980379/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=tripathi1988&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jyoti-swaroop-mani-tripathi-741980379/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jyotiswaroop.niit1@gmail.com)
+![Location](https://img.shields.io/badge/Based_in-Noida,_India-555555?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Status](https://img.shields.io/badge/Open_to-Opportunities-2ea44f?style=for-the-badge)
 
 </div>
 
 ---
 
-<div align="center">
+## About
 
-## 🐧 Beyond the Terminal
+I'm a Linux System Administrator (L2) who keeps enterprise infrastructure stable, secure and predictable. My day-to-day work covers production operations in a mission-critical Government Data Centre, working alongside network, storage, database, middleware, application and security teams to keep business-critical services running.
 
-**Building. Automating. Troubleshooting. Exploring Linux.**
-
-</div>
-
-I enjoy working with Linux systems, enterprise infrastructure, automation technologies, and open-source platforms.
-
-My technical world revolves around understanding how systems work, solving infrastructure challenges, and continuously improving my Linux engineering skills.
+I'm now building on that foundation toward **Linux Systems Engineering, DevOps and Cloud Engineering** with a focus on infrastructure as code, configuration management and repeatable, automated operations.
 
 ---
 
-## ⚡ My Technology Universe
+## What I Do
 
-<div align="center">
-
-### 🐧 LINUX ECOSYSTEM
-
-<img src="https://skillicons.dev/icons?i=redhat,linux,ubuntu,bash" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/RHEL-EE0000?style=flat-square&logo=redhat&logoColor=white"/>
-<img src="https://img.shields.io/badge/AlmaLinux-0078D4?style=flat-square&logo=almalinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Rocky_Linux-10B981?style=flat-square&logo=rockylinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/CentOS-262577?style=flat-square&logo=centos&logoColor=white"/>
-
-<br/><br/>
-
-### ⚙️ AUTOMATION & CONFIGURATION MANAGEMENT
-
-<img src="https://skillicons.dev/icons?i=ansible,bash,git,github" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Ansible_Automation_Platform-EE0000?style=flat-square&logo=redhat&logoColor=white"/>
-<img src="https://img.shields.io/badge/Red_Hat_Satellite-CC0000?style=flat-square&logo=redhat&logoColor=white"/>
-<img src="https://img.shields.io/badge/Puppet-FFAE1A?style=flat-square&logo=puppet&logoColor=black"/>
-
-<br/><br/>
-
-### ☸️ CONTAINERS & ORCHESTRATION
-
-<img src="https://skillicons.dev/icons?i=kubernetes,docker" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white"/>
-
-<br/><br/>
-
-### 🖥️ INFRASTRUCTURE & VIRTUALIZATION
-
-<img src="https://skillicons.dev/icons?i=vmware,jenkins" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/KVM-Virtualization-607078?style=flat-square"/>
-<img src="https://img.shields.io/badge/Proxmox-Virtualization-E57000?style=flat-square"/>
-<img src="https://img.shields.io/badge/Networking-TCP%2FIP-2563EB?style=flat-square"/>
-
-<br/><br/>
-
-### 📊 MONITORING & SERVER TECHNOLOGIES
-
-<img src="https://img.shields.io/badge/Zabbix-DC382D?style=flat-square&logo=zabbix&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nagios-000000?style=flat-square&logo=nagios&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
-
-</div>
+| Area | Focus |
+|---|---|
+| **Production Operations** | Incident, service-request and change management; health monitoring; root cause analysis |
+| **Patching & Hardening** | OS patching, security fixes, SELinux, firewalld, SSH hardening, TLS certificate management |
+| **Storage & Filesystems** | LVM, XFS/ext4, software RAID, Stratis, VDO, LUKS, multipathing, iSCSI, quotas |
+| **Networking** | Bonding, teaming, VLANs, routing, SSH tunnelling and port forwarding, packet analysis |
+| **Virtualization** | KVM in production; VMware vCenter and Proxmox in lab |
+| **Automation & IaC** | Ansible, Ansible Automation Platform, Terraform, Bash, Jenkins CI/CD |
+| **Cloud** | AWS (EC2, VPC, IAM, S3, RDS, Route 53, ELB, Auto Scaling, Lambda, ECS Fargate, CloudFormation) |
 
 ---
 
-## 🔥 What I Explore
+## Tech Stack
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Operating Systems**
 
-### 🐧 Linux Engineering
+![RHEL](https://img.shields.io/badge/RHEL_8/9/10-EE0000?style=flat-square&logo=redhat&logoColor=white)
+![AlmaLinux](https://img.shields.io/badge/AlmaLinux-000000?style=flat-square&logo=almalinux&logoColor=white)
+![Rocky](https://img.shields.io/badge/Rocky_Linux-10B981?style=flat-square&logo=rockylinux&logoColor=white)
+![CentOS](https://img.shields.io/badge/CentOS-262577?style=flat-square&logo=centos&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 
-- Enterprise Linux Administration
-- Linux Troubleshooting
-- Storage & Filesystems
-- SELinux & Firewalld
-- Kernel & Boot Management
-- Bash Scripting
+**Automation & Configuration Management**
 
-</td>
-<td width="50%" valign="top">
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![AAP](https://img.shields.io/badge/Ansible_Automation_Platform-EE0000?style=flat-square&logo=redhat&logoColor=white)
+![Red Hat Satellite](https://img.shields.io/badge/Red_Hat_Satellite-EE0000?style=flat-square&logo=redhat&logoColor=white)
+![Puppet](https://img.shields.io/badge/Puppet-FFAE1A?style=flat-square&logo=puppet&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-### ⚙️ Infrastructure Automation
+**Cloud & Infrastructure as Code**
 
-- Ansible Playbooks & Roles
-- Ansible Automation Platform
-- Red Hat Satellite
-- Configuration Management
-- Infrastructure Operations
-- Automation Workflows
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Containers & Orchestration**
 
-### ☸️ Container Technologies
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
 
-- Kubernetes Resources
-- Docker & Podman
-- Container Networking
-- Container Storage
-- Workload Management
+**CI/CD & Version Control**
 
-</td>
-<td width="50%" valign="top">
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-### 💻 System Programming
+**Virtualization**
 
-- C Programming
-- Linux System Calls
-- Linux Internals
-- Process Management
-- Networking Fundamentals
-- System-Level Concepts
+![KVM](https://img.shields.io/badge/KVM-FF6600?style=flat-square&logo=linux&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware_vCenter-607078?style=flat-square&logo=vmware&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
 
-</td>
-</tr>
-</table>
+**Monitoring & Observability**
 
----
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat-square&logo=zabbix&logoColor=white)
+![Nagios](https://img.shields.io/badge/Nagios-1D2B3A?style=flat-square)
 
-## 🖥️ Inside My Linux Terminal
+**Web, Proxy & Services**
 
-```bash
-[root@linux ~]# whoami
-jyoti-swaroop-mani-tripathi
-
-[root@linux ~]# uname -s
-Linux
-
-[root@linux ~]# cat /etc/os-release
-Red Hat Enterprise Linux
-
-[root@linux ~]# systemctl status linux-engineering
-Active: active (learning)
-
-[root@linux ~]# echo "Keep Learning. Keep Building."
-Keep Learning. Keep Building.
-```
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+![HAProxy](https://img.shields.io/badge/HAProxy-0A3D62?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 
 ---
 
-## 📈 GitHub Activity
+## Home Lab
+
+I run a personal lab to practise what I later apply in production. It includes:
+
+- **Identity & directory:** FreeIPA, LDAP with AutoFS, NIS
+- **High availability:** PCS clusters, HAProxy with Keepalived, Varnish cache
+- **Provisioning & content:** Foreman/Katello, Red Hat Satellite, Apache-based DNF/YUM repositories, Puppet
+- **Monitoring & logging:** Zabbix, Nagios, Prometheus + Grafana, centralised rsyslog
+- **Mail & collaboration:** Postfix, Sendmail, Zimbra, RoundCube, SquirrelMail
+- **Platform services:** Jenkins, Tomcat, OpenVPN, Hadoop single-node, LAMP stack
+- **Cloud:** AWS environments provisioned with Terraform
+
+---
+
+## Currently Focused On
+
+- Infrastructure as Code with **Terraform** on AWS
+- Larger-scale automation with **Ansible Automation Platform**
+- **Kubernetes** and container workflows with Podman and Docker
+- CI/CD pipelines with **Jenkins**
+- Documenting production-grade **KVM virtualization on RHEL 9**
+
+---
+
+## Professional Snapshot
+
+| | |
+|---|---|
+| **Current role** | Linux System Administrator (L2), Silvereye IT Solutions, Government Data Centre deployment, New Delhi |
+| **Previous** | Technical Support Engineer (Linux Server Support), Cloudwalks Hosting |
+| **Foundation** | 9 years of Linux and IT support before moving into server administration |
+| **Tooling** | OBM for alerting, SMAX for ticketing, PuTTY, MobaXterm |
+| **Education** | B.Sc. IT (Kuvempu University), GNIIT Software Engineering (NIIT) |
+| **Languages** | Hindi (native), English (professional) |
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tripathi1988&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tripathi1988&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=tripathi1988&theme=tokyonight&hide_border=true"/>
+![Stats](https://github-readme-stats.vercel.app/api?username=tripathi1988&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tripathi1988&layout=compact&theme=github_dark&hide_border=true)
 
 </div>
 
 ---
 
-## 🐍 Contribution Graph
+## Let's Connect
+
+I'm open to roles in **Linux System Engineering, DevOps and Cloud Engineering**, and always glad to talk shop about RHEL, automation and infrastructure.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tripathi1988/tripathi1988/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
-## 🌱 Always Learning
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Focus-Linux_Engineering-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Interest-Linux_Kernel-1E40AF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Exploring-C_Programming-2563EB?style=for-the-badge"/>
-
-<br/><br/>
-
-**Understand the System. Master the Terminal. Engineer the Future.**
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Let's Connect & Grow Together
-
-<a href="https://www.linkedin.com/in/jyoti-swaroop-mani-tripathi-741980379/">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/tripathi1988">
-<img src="https://img.shields.io/badge/Explore_GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**🐧 Powered by Linux | Driven by Curiosity | Built with Passion**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E3A8A,100:0F172A&height=110&section=footer" width="100%"/>
+[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jyoti-swaroop-mani-tripathi-741980379/)
+[![Email](https://img.shields.io/badge/Write_to-Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Jyotiswaroop.niit1@gmail.com)
 
 </div>
