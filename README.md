@@ -119,52 +119,6 @@ Currently expanding my expertise in **Linux Systems Engineering and Cloud Infras
 
 ---
 
-## 🔬 Home Lab & Hands-on Practice
-
-Building and experimenting with enterprise-style infrastructure in my personal lab.
-
-| Area | Technologies |
-|---|---|
-| Linux Administration | RHEL, AlmaLinux, Rocky Linux |
-| Automation | Ansible, AAP, Puppet, Bash |
-| Cloud & IaC | AWS, Terraform |
-| Virtualization | KVM, VMware, Proxmox |
-| Containers | Docker, Podman, Kubernetes |
-| High Availability | PCS, HAProxy, Keepalived |
-| Identity Management | FreeIPA, LDAP, AutoFS |
-| Monitoring | Zabbix, Prometheus, Grafana, Nagios |
-| Repository Management | Satellite, Foreman, Katello |
-| Web Infrastructure | Apache, Nginx, Tomcat |
-
----
-
-## 🚀 Featured Technical Projects
-
-I use GitHub to document my practical learning, automation scripts, infrastructure configurations and technical labs.
-
-Some areas I'm building and documenting:
-
-- 🐧 **Linux Administration:** System administration, storage, networking and troubleshooting.
-- ⚙️ **Ansible Automation:** Playbooks, roles, inventory management and server automation.
-- 🔴 **Ansible Automation Platform:** Projects, Inventories, Job Templates and Execution Environments.
-- ☁️ **AWS & Terraform:** Cloud infrastructure provisioning and AWS CLI practice.
-- 🐳 **Docker & Podman:** Container management, image builds, networking and persistent storage.
-- ☸️ **Kubernetes:** Cluster administration, workloads, services and troubleshooting.
-- 🖥️ **KVM Virtualization:** RHEL-based virtualization and VM management.
-
----
-
-## 📚 Currently Exploring
-
-- Advanced Ansible Automation Platform
-- AWS Cloud Administration & Architecture
-- Terraform Infrastructure as Code
-- Kubernetes Administration
-- Python for Infrastructure Automation
-- Enterprise Linux & KVM Virtualization
-
----
-
 ## 📈 GitHub Analytics
 
 <div align="center">
