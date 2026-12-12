@@ -27,21 +27,21 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Linux System Administrator focused on **Enterprise Linux Infrastructure, Server Administration, Automation and Cloud Technologies**.
+I'm a Linux System Administrator focused on **Enterprise Linux Infrastructure, DevOps, Automation and Cloud Technologies**.
 
 I enjoy working with Linux servers, configuring infrastructure services, troubleshooting production environments, automating repetitive tasks and building practical infrastructure labs.
 
 My technical interests include:
 
 - 🐧 Enterprise Linux Administration (RHEL)
-- ⚙️ Ansible & Ansible Automation Platform
+- ⚙️ Ansible
 - ☁️ AWS Cloud & Terraform
 - 🐳 Docker, Podman & Kubernetes
 - 🖥️ KVM, VMware & Proxmox Virtualization
 - 📊 Monitoring & Infrastructure Observability
 - 🔧 Bash & Python Automation
 
-Currently expanding my expertise in **Linux Systems Engineering and Cloud Infrastructure Automation**.
+Currently expanding my expertise in **DevOps Engineering**.
 
 ---
 
