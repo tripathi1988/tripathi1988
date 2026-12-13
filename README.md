@@ -39,7 +39,7 @@ My technical interests include:
 - 🐳 Docker, Podman & Kubernetes
 - 🖥️ KVM, VMware & Proxmox Virtualization
 - 📊 Monitoring & Infrastructure Observability
-- 🔧 Bash & Python Automation
+- 🔧 Bash Automation
 
 Currently expanding my expertise in **DevOps Engineering**.
 
