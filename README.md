@@ -290,7 +290,7 @@ I believe practical implementation, troubleshooting and continuous learning are 
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:0F172A,100:1D4ED8&text=05%20%7C%20CONTINUOUS%20LEARNING&fontSize=23&fontColor=FFFFFF"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=700&color=22C55E&center=true&vCenter=true&width=700&lines=Enterprise+Linux+Engineering;Advanced+Ansible+Automation;AWS+Cloud+Infrastructure;Terraform+Infrastructure+as+Code;Kubernetes+%26+OpenShift;Infrastructure+Monitoring"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=700&color=22C55E&center=true&vCenter=true&width=700&lines=Enterprise+Linux+Engineering;Advanced+Ansible+Automation;AWS+Cloud+Infrastructure;Terraform+Infrastructure+as+Code;Kubernetes;Infrastructure+Monitoring"/>
 
 </div>
 
