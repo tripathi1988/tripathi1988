@@ -327,7 +327,7 @@ Let's connect, share knowledge and build something useful.
 <img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="mailto:Jyotiswaroop.niit1@gmail.com">
+<a href="mailto:jyotiswaroopmanit@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
