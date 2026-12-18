@@ -285,13 +285,9 @@ I believe practical implementation, troubleshooting and continuous learning are 
 <!-- ================= CONTRIBUTION SNAKE ================= -->
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:164E63,100:0891B2&text=05%20%7C%20CONTRIBUTION%20ACTIVITY&fontSize=23&fontColor=FFFFFF"/>
-
-<br/><br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/tripathi1988/tripathi1988/output/snake.svg" alt="Contribution Snake"/>
-
+  <img width="100%"
+  src="https://raw.githubusercontent.com/tripathi1988/tripathi1988/output/snake.svg"
+  alt="Contribution Snake"/>
 </div>
 
 ---
