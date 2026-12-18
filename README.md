@@ -99,13 +99,12 @@ My engineering approach is based on:
 
 ### 🐳 CONTAINERS & ORCHESTRATION
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,openshift&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark"/>
 
 <p>
 <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker"/>
 <img src="https://img.shields.io/badge/Podman-Containers-892CA0?style=for-the-badge&logo=podman"/>
 <img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes"/>
-<img src="https://img.shields.io/badge/OpenShift-Container%20Platform-EE0000?style=for-the-badge&logo=redhatopenshift"/>
 <img src="https://img.shields.io/badge/Helm-Kubernetes-0F1689?style=for-the-badge&logo=helm"/>
 </p>
 
