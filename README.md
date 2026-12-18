@@ -22,9 +22,11 @@
 <a href="https://www.linkedin.com/in/jyoti-swaroop-mani-tripathi-741980379/">
 <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
+
 <a href="https://github.com/tripathi1988">
 <img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github"/>
 </a>
+
 <a href="mailto:Jyotiswaroop.niit1@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
@@ -37,7 +39,7 @@
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+<!-- ================= 01 ABOUT ME ================= -->
 
 <div align="center">
 
@@ -55,7 +57,7 @@ My engineering approach is based on:
 
 ---
 
-<!-- ================= INFRASTRUCTURE ================= -->
+<!-- ================= 02 TECHNOLOGY ECOSYSTEM ================= -->
 
 <div align="center">
 
@@ -188,7 +190,7 @@ My engineering approach is based on:
 
 ---
 
-<!-- ================= HANDS ON LABS ================= -->
+<!-- ================= 03 HANDS-ON LABS ================= -->
 
 <div align="center">
 
@@ -258,7 +260,7 @@ I believe practical implementation, troubleshooting and continuous learning are 
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
+<!-- ================= 04 GITHUB ANALYTICS ================= -->
 
 <div align="center">
 
@@ -282,11 +284,11 @@ I believe practical implementation, troubleshooting and continuous learning are 
 
 ---
 
-<!-- ================= LEARNING ================= -->
+<!-- ================= 05 CONTINUOUS LEARNING ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:0F172A,100:1D4ED8&text=06%20%7C%20CONTINUOUS%20LEARNING&fontSize=23&fontColor=FFFFFF"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:0F172A,100:1D4ED8&text=05%20%7C%20CONTINUOUS%20LEARNING&fontSize=23&fontColor=FFFFFF"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=700&color=22C55E&center=true&vCenter=true&width=700&lines=Enterprise+Linux+Engineering;Advanced+Ansible+Automation;AWS+Cloud+Infrastructure;Terraform+Infrastructure+as+Code;Kubernetes+%26+OpenShift;Infrastructure+Monitoring"/>
 
