@@ -1,7 +1,7 @@
 
 <!--
   JYOTI SWAROOP MANI TRIPATHI
-  Linux System Administrator | Enterprise Infrastructure | Automation
+  Linux System Administrator | DevOps Engineer | Enterprise Infrastructure | Automation
   RHEL | Ansible | AWS | Terraform | Docker | Kubernetes
 -->
 
@@ -11,7 +11,7 @@
 
 <a href="https://github.com/tripathi1988">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,35:1D4ED8,70:0891B2,100:06B6D4&text=JYOTI%20SWAROOP%20MANI%20TRIPATHI&fontSize=31&fontColor=FFFFFF&fontAlignY=38&desc=LINUX%20SYSTEM%20ADMINISTRATOR%20%7C%20INFRASTRUCTURE%20%7C%20AUTOMATION&descSize=14&descAlignY=58&animation=fadeIn&fontAlign=50"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,35:1D4ED8,70:0891B2,100:06B6D4&text=JYOTI%20SWAROOP%20MANI%20TRIPATHI&fontSize=31&fontColor=FFFFFF&fontAlignY=38&desc=LINUX%20SYSTEM%20ADMINISTRATOR%20%7C%20DEVOPS%20ENGINEER%20%7C%20INFRASTRUCTURE%20%7C%20AUTOMATION&descSize=14&descAlignY=58&animation=fadeIn&fontAlign=50"/>
 
 </a>
 
@@ -25,7 +25,7 @@
 <a href="https://github.com/tripathi1988">
 <img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github"/>
 </a>
-<a href="mailto:jyotiswaroopmanit@gmail.com">
+<a href="mailto:Jyotiswaroop.niit1@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
@@ -45,7 +45,7 @@
 
 </div>
 
-I'm **Jyoti Swaroop Mani Tripathi**, a Linux System Administrator focused on Enterprise Linux Infrastructure, Automation and Cloud Technologies.
+I'm **Jyoti Swaroop Mani Tripathi**, a Linux System Administrator and DevOps Engineer focused on Enterprise Linux Infrastructure, Automation, Cloud Technologies and Modern Infrastructure Practices.
 
 I enjoy managing Linux servers, configuring infrastructure services, troubleshooting system issues, automating repetitive tasks and building practical infrastructure labs.
 
@@ -326,7 +326,7 @@ Let's connect, share knowledge and build something useful.
 <img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="mailto:jyotiswaroopmanit@gmail.com">
+<a href="mailto:Jyotiswaroop.niit1@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
