@@ -282,16 +282,6 @@ I believe practical implementation, troubleshooting and continuous learning are 
 
 ---
 
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
-<div align="center">
-  <img width="100%"
-  src="https://raw.githubusercontent.com/tripathi1988/tripathi1988/output/snake.svg"
-  alt="Contribution Snake"/>
-</div>
-
----
-
 <!-- ================= LEARNING ================= -->
 
 <div align="center">
