@@ -15,7 +15,7 @@
 
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Enterprise+Linux+Administration;Infrastructure+Automation+with+Ansible;AWS+Cloud+%26+Terraform;Docker+%7C+Kubernetes+%7C+OpenShift;Monitoring+%26+Infrastructure+Operations" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Enterprise+Linux+Administration;Infrastructure+Automation+with+Ansible;AWS+Cloud+%26+Terraform;Docker+%7C+Kubernetes;Monitoring+%26+Infrastructure+Operations" />
 
 <br/><br/>
 
@@ -25,7 +25,7 @@
 <a href="https://github.com/tripathi1988">
 <img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github"/>
 </a>
-<a href="mailto:Jyotiswaroop.niit1@gmail.com">
+<a href="mailto:jyotiswaroopmanit@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
