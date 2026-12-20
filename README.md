@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,50:1D4ED8,100:0891B2&text=JYOTI%20SWAROOP%20TRIPATHI&fontSize=38&fontColor=FFFFFF&animation=twinkling&desc=%24%20sudo%20systemctl%20start%20career.service&descSize=18&descAlignY=72"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,50:1D4ED8,100:0891B2&text=JYOTI%20SWAROOP%20TRIPATHI&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=%24%20sudo%20systemctl%20start%20career.service&descSize=18&descAlignY=60"/>
 
 <a href="https://github.com/tripathi1988/tripathi1988">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Linux+System+Administrator+(L2);Enterprise+Linux+%7C+RHEL+%7C+Alma+%7C+Rocky;Automating+with+Bash+%2B+Ansible+%2B+AAP;Learning+Linux+System+Programming+(C%2FC%2B%2B);Goal%3A+Linux+System+Engineer" alt="Typing SVG"/>
